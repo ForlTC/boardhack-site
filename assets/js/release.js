@@ -1,8 +1,8 @@
 (function () {
   'use strict';
 
-  // Stage 6: replace ForlTC with the GitHub owner that hosts both
-  // this site and its releases. No other change is needed for downloads.
+  // GitHub owner/repo hosting this site and its releases. Downloads use the
+  // site repository; the APK asset is always named app.apk.
   var GITHUB_OWNER = 'ForlTC';
   var SITE_REPO = 'boardhack-site';
   var APP_REPO = 'boardhack';
@@ -135,10 +135,6 @@
     } else {
       var localFallback = await loadFallback();
       if (localFallback) render(localFallback);
-    }
-
-    if (GITHUB_OWNER === 'ForlTC') {
-      return lastRelease;
     }
 
     try {
