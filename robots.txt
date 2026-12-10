@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /play/
+Sitemap: https://ForlTC.github.io/boardhack-site/sitemap.xml

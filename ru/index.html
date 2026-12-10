@@ -1,0 +1,385 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BoardHack — помощник для шахмат, шашек и настольных игр</title>
+  <meta name="description" content="BoardHack — Android-помощник для шахмат, шашек и уголков с локальными компьютерными движками, голосовым вводом ходов и озвучкой ответов движка.">
+  <meta name="theme-color" content="#0c0a08">
+  <link rel="canonical" href="https://ForlTC.github.io/boardhack-site/ru/">
+  <link rel="alternate" hreflang="en" href="https://ForlTC.github.io/boardhack-site/en/">
+  <link rel="alternate" hreflang="ru" href="https://ForlTC.github.io/boardhack-site/ru/">
+  <link rel="alternate" hreflang="x-default" href="https://ForlTC.github.io/boardhack-site/en/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="BoardHack">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:url" content="https://ForlTC.github.io/boardhack-site/ru/">
+  <meta property="og:title" content="BoardHack — помощник для шахмат, шашек и настольных игр">
+  <meta property="og:description" content="BoardHack — Android-помощник для шахмат, шашек и уголков с локальными компьютерными движками, голосовым вводом ходов и озвучкой ответов движка.">
+  <meta property="og:image" content="https://ForlTC.github.io/boardhack-site/assets/img/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="BoardHack — помощник для шахмат, шашек и настольных игр">
+  <meta name="twitter:description" content="BoardHack — Android-помощник для шахмат, шашек и уголков с локальными компьютерными движками, голосовым вводом ходов и озвучкой ответов движка.">
+  <meta name="twitter:image" content="https://ForlTC.github.io/boardhack-site/assets/img/og-image.jpg">
+  <!-- GOOGLE_VERIFICATION_META: replace this comment with <meta name="google-site-verification" content="PASTE_TOKEN_HERE" /> after creating the Search Console property. -->
+  <link rel="icon" href="../assets/img/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="../assets/img/icon-192.png" sizes="192x192" type="image/png">
+  <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+  <script>
+    (function () {
+      try {
+        var query = new URLSearchParams(location.search).get('lang');
+        var stored = localStorage.getItem('boardhack-lang');
+        var pathLang = location.pathname.indexOf('/ru/') >= 0 ? 'ru' : (location.pathname.indexOf('/en/') >= 0 ? 'en' : null);
+        var browserLang = (navigator.languages || [navigator.language || 'en']).find(function (l) {
+          return (l || '').toLowerCase().indexOf('ru') === 0;
+        }) ? 'ru' : 'en';
+        var lang = query || pathLang || stored || browserLang;
+        lang = lang === 'ru' ? 'ru' : 'en';
+        window.__boardhackLang = lang;
+        document.documentElement.lang = lang;
+        document.documentElement.dataset.lang = lang;
+        document.documentElement.classList.add('js');
+        if (query) localStorage.setItem('boardhack-lang', lang);
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="../assets/css/fonts.css?v=7">
+  <link rel="stylesheet" href="../assets/css/styles.css?v=7">
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="BoardHack">
+        <img src="../assets/img/icon-192.png" alt="" width="38" height="38">
+        <span>BoardHack</span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" data-i18n-aria="navLabel" aria-label="Primary">
+        <a href="#games" data-i18n="navGames">Games</a>
+        <a href="#features" data-i18n="navFeatures">Features</a>
+        <a href="#how" data-i18n="navHow">How it works</a>
+        <a href="#faq" data-i18n="navFaq">FAQ</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switch" role="group" data-i18n-aria="languageLabel" aria-label="Language">
+          <button type="button" data-lang-btn="ru" aria-pressed="false">RU</button>
+          <button type="button" data-lang-btn="en" aria-pressed="true">EN</button>
+        </div>
+        <a class="btn btn-amber btn-small js-download-apk" href="https://github.com/ForlTC/boardhack-site/releases/latest/download/app.apk" download>
+          <span data-i18n="downloadShort">Download</span>
+        </a>
+        <button class="burger" type="button" aria-expanded="false" aria-controls="mainNav" data-i18n-aria="menuLabel" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span><span data-i18n="eyebrow">Android 8.0+ · arm64 · local engines</span></p>
+          <h1>
+            <span data-i18n="heroTitle1">Play on a real board.</span><br>
+            <span class="accent" data-i18n="heroTitle2">BoardHack plays your side.</span>
+          </h1>
+          <p class="lede" data-i18n="heroText">BoardHack follows your game on a real board and plays your side. Just give it the opponent’s move — by voice or with invisible input, phone in hand — and keep your eyes on the board.</p>
+          <div class="hero-actions">
+            <a class="btn btn-amber btn-large js-download-apk" href="https://github.com/ForlTC/boardhack-site/releases/latest/download/app.apk" download>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v11m0 0 4.5-4.5M12 14 7.5 9.5M4.5 17.5v2A1.5 1.5 0 0 0 6 21h12a1.5 1.5 0 0 0 1.5-1.5v-2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span data-i18n="downloadApk">Download APK</span>
+            </a>
+            <button class="btn btn-ghost btn-large" type="button" id="qrOpenBtn">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h3v3h-3zM19 14h1v1h-1zM14 19h1v1h-1zM17 19h3v1h-3zM19 17h1v2h-2z" fill="currentColor"/></svg>
+              <span data-i18n="openPhone">Open on phone</span>
+            </button>
+            <a class="btn btn-ghost btn-large js-repo-link" href="https://github.com/ForlTC/boardhack-site" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span data-i18n="viewGithub">View on GitHub</span>
+            </a>
+          </div>
+          <p class="hero-meta">
+            <span data-i18n="versionWord">Version</span> <strong data-release-version>v1.0</strong>
+            <span aria-hidden="true">·</span> <span data-release-size>66.8 MiB</span>
+            <span aria-hidden="true">·</span> Android 8.0+ <span aria-hidden="true">·</span> arm64-v8a
+          </p>
+          <p class="hero-privacy" data-i18n="heroPrivacy">No account, ads or analytics; internet is only used for optional update checks.</p>
+        </div>
+
+        <div class="hero-visual reveal" aria-label="BoardHack artwork">
+          <div class="hero-art-card">
+            <img src="../assets/img/hero-art.webp" data-i18n-alt="heroArtAlt" alt="BoardHack artwork: a chess king wearing a gaming headset" width="1000" height="1000">
+            <div class="hero-chip chip-voice">
+              <span class="chip-icon" aria-hidden="true">🎙</span>
+              <span><strong data-i18n="heroChipVoiceTitle">Pass a move</strong><small data-i18n="heroChipVoiceText">b2 — b4</small></span>
+            </div>
+            <div class="hero-chip chip-engine">
+              <span class="chip-icon" aria-hidden="true">♞</span>
+              <span><strong data-i18n="heroChipEngineTitle">Engine reply</strong><small data-i18n="heroChipEngineText">spoken in your headset</small></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="games">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span><span data-i18n="gamesEyebrow">Three games, one assistant</span></p>
+          <h2 data-i18n="gamesTitle">Built for the board in front of you</h2>
+          <p data-i18n="gamesLead">The phone does not replace the board. It keeps track of the position, plays your side and tells you the move — so the real pieces stay in the game.</p>
+        </div>
+
+        <div class="cards-grid games-grid">
+          <article class="card game-card reveal">
+            <button type="button" class="game-shot" data-lightbox data-i18n-aria="openChessScreenshot" aria-label="Open chess screenshot">
+              <img src="../assets/img/screenshot-chess-ru.webp" data-screenshot-ru="../assets/img/screenshot-chess-ru.webp" data-screenshot-en="../assets/img/screenshot-chess-en.webp" data-i18n-alt="screenshotChessAlt" alt="Chess starting position" width="760" height="1562" loading="lazy">
+            </button>
+            <h3 data-i18n="chessTitle">Chess</h3>
+            <p data-i18n="chessText">Full chess rules with Stockfish running locally as a separate engine process. Five difficulty levels use one clear ladder, from gentle to full strength.</p>
+            <ul class="meta-list">
+              <li data-i18n="chessMeta1">Stockfish · levels 1–5</li>
+              <li data-i18n="chessMeta2">FEN position editor</li>
+            </ul>
+          </article>
+
+          <article class="card game-card reveal">
+            <button type="button" class="game-shot" data-lightbox data-i18n-aria="openDraughtsScreenshot" aria-label="Open draughts screenshot">
+              <img src="../assets/img/screenshot-draughts-ru.webp" data-screenshot-ru="../assets/img/screenshot-draughts-ru.webp" data-screenshot-en="../assets/img/screenshot-draughts-en.webp" data-i18n-alt="screenshotDraughtsAlt" alt="Draughts starting position" width="760" height="1562" loading="lazy">
+            </button>
+            <h3 data-i18n="draughtsTitle">Draughts</h3>
+            <p data-i18n="draughtsText">8×8 draughts powered by py-draughts on the device. Russian, Brazilian and English variants are available; chains and captures follow the chosen rules.</p>
+            <ul class="meta-list">
+              <li data-i18n="draughtsMeta1">Russian · Brazilian · English</li>
+              <li data-i18n="draughtsMeta2">Depth-capped engine levels</li>
+            </ul>
+          </article>
+
+          <article class="card game-card reveal">
+            <button type="button" class="game-shot" data-lightbox data-i18n-aria="openCornersScreenshot" aria-label="Open corners screenshot">
+              <img src="../assets/img/screenshot-corners-ru.webp" data-screenshot-ru="../assets/img/screenshot-corners-ru.webp" data-screenshot-en="../assets/img/screenshot-corners-en.webp" data-i18n-alt="screenshotCornersAlt" alt="Corners starting position" width="760" height="1562" loading="lazy">
+            </button>
+            <h3 data-i18n="cornersTitle">Corners</h3>
+            <p data-i18n="cornersText">The classic corners game with a custom engine written for this app. Standard 3×3, 3×4, 4×4 and triangle setups — or a position of your own from the editor.</p>
+            <ul class="meta-list">
+              <li data-i18n="cornersMeta1">Multiple home shapes and presets</li>
+              <li data-i18n="cornersMeta2">1–10 second move budget</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="features">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2 data-i18n="featuresTitle">An invisible agent plays for you</h2>
+        </div>
+
+        <div class="cards-grid features-grid">
+          <article class="card feature-card reveal">
+            <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 14a3 3 0 0 0 3-3V6a3 3 0 1 0-6 0v5a3 3 0 0 0 3 3Zm7-3a7 7 0 0 1-14 0M12 18v3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div>
+            <h3 data-i18n="featureVoiceTitle">Pass a move by voice</h3>
+            <p data-i18n="featureVoiceText">Tap the microphone or a headset button and say the opponent’s move in your own coordinates: “b two to b four.” After replying, BoardHack turns the microphone back on.</p>
+          </article>
+          <article class="card feature-card reveal">
+            <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 9.5v5h3.2L12 18.8V5.2L7.2 9.5H4Z" fill="currentColor"/><path d="M15.5 9.2a4 4 0 0 1 0 5.6M17.8 6.8a7.4 7.4 0 0 1 0 10.4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div>
+            <h3 data-i18n="featureSpeechTitle">Moves spoken aloud</h3>
+            <p data-i18n="featureSpeechText">The engine’s reply is spoken as coordinates, such as “b2 — d4”. Phrases, speed and volume are adjustable; sound goes to your headset by default.</p>
+          </article>
+          <article class="card feature-card reveal">
+            <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12Zm9.5 3a3 3 0 1 0 0-6 3 3 0 0 0 0 6ZM4 4l16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+            <h3 data-i18n="featureBlindTitle">Invisible input</h3>
+            <p data-i18n="featureBlindText">Keep the phone in your hand or under the table without looking at the screen: letters on the left, ranks on the right, each choice spoken in your headset. To everyone else, it is almost invisible.</p>
+          </article>
+          <article class="card feature-card reveal">
+            <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3a5 5 0 0 1 5 5c0 2-1 3.2-1 5H8c0-1.8-1-3-1-5a5 5 0 0 1 5-5ZM8.5 16h7M9.5 19h5M10.5 21.5h3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+            <h3 data-i18n="featureAutoTitle">Automatic play for your side</h3>
+            <p data-i18n="featureAutoText">When it is your turn, BoardHack searches and applies its move right away. There is no hint button — it plays your side for you.</p>
+          </article>
+          <article class="card feature-card reveal">
+            <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 20h16M6 16.5 17.8 4.7a2.1 2.1 0 0 1 3 3L9 19.5H6v-3Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+            <h3 data-i18n="featureEditorTitle">Position editor</h3>
+            <p data-i18n="featureEditorText">Set up any starting position for all three games, choose your side and orientation, and start from that exact board.</p>
+          </article>
+          <article class="card feature-card reveal">
+            <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="7" y="3" width="10" height="18" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M17.5 4.2a4.6 4.6 0 0 1 1.6 4.2 4.6 4.6 0 0 1-1.5 3.4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="M12 18.2h.01" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></div>
+            <h3 data-i18n="featureBackgroundTitle">Works in the background</h3>
+            <p data-i18n="featureBackgroundText">Background the app or turn the screen off — the voice assistant keeps working through its foreground service, and replies arrive through your headset.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="how">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span><span data-i18n="howEyebrow">How it works</span></p>
+          <h2 data-i18n="howTitle">Three steps, eyes on the board</h2>
+        </div>
+        <ol class="steps-grid">
+          <li class="card step-card reveal">
+            <span class="step-number">1</span>
+            <h3 data-i18n="step1Title">Play on a real board</h3>
+            <p data-i18n="step1Text">You play with real pieces while the app tracks the position and plays for you. Choose a game, your side and the board orientation.</p>
+          </li>
+          <li class="card step-card reveal">
+            <span class="step-number">2</span>
+            <h3 data-i18n="step2Title">Give it the opponent’s move</h3>
+            <p data-i18n="step2Text">Say it by voice — “b two to b four” in your own coordinates — or use invisible input, holding the phone without looking at the screen. The move is checked against the position.</p>
+          </li>
+          <li class="card step-card reveal">
+            <span class="step-number">3</span>
+            <h3 data-i18n="step3Title">Play the spoken reply</h3>
+            <p data-i18n="step3Text">The app picks and plays its reply for you, then speaks it. Move the real piece — in voice mode the microphone turns back on by itself.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section" id="download">
+      <div class="container">
+        <div class="download-card reveal">
+          <img class="download-icon" src="../assets/img/icon-192.png" alt="" width="96" height="96">
+          <div class="download-copy">
+            <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span><span data-i18n="downloadEyebrow">Latest stable Android release</span></p>
+            <h2 data-i18n="downloadTitle">Download BoardHack</h2>
+            <p data-i18n="downloadLead">One APK for all three games. The button always points to the newest stable release asset.</p>
+            <dl class="release-facts">
+              <div><dt data-i18n="versionLabel">Version</dt><dd data-release-version>v1.0</dd></div>
+              <div><dt data-i18n="releasedLabel">Released</dt><dd data-release-date>9 Dec 2026</dd></div>
+              <div><dt data-i18n="sizeLabel">Size</dt><dd data-release-size>66.8 MiB</dd></div>
+              <div><dt data-i18n="requirementsLabel">Requirements</dt><dd data-i18n="requirementsValue">Android 8.0+ · arm64-v8a</dd></div>
+            </dl>
+            <p class="release-sha"><span data-i18n="shaLabel">SHA-256</span>: <code data-release-sha>1fa7a82172eb02c482b3aa841d5991e4d54c2997e2ce65ece7ef7a988ffa9285</code></p>
+            <div class="download-actions">
+              <a class="btn btn-amber btn-large js-download-apk" href="https://github.com/ForlTC/boardhack-site/releases/latest/download/app.apk" download>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v11m0 0 4.5-4.5M12 14 7.5 9.5M4.5 17.5v2A1.5 1.5 0 0 0 6 21h12a1.5 1.5 0 0 0 1.5-1.5v-2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                <span data-i18n="downloadButton">Download app.apk</span>
+              </a>
+              <a class="btn btn-ghost btn-large js-releases-link" href="https://github.com/ForlTC/boardhack-site/releases" target="_blank" rel="noopener noreferrer" data-i18n="allReleases">All releases</a>
+            </div>
+            <p class="update-note" data-i18n="updateNote">Installed BoardHack can check for updates at launch when internet is available and notify you about a new release. Open the downloaded app.apk and allow installation if Android asks.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="faq">
+      <div class="container faq-container">
+        <div class="section-head reveal">
+          <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span><span data-i18n="faqEyebrow">Questions</span></p>
+          <h2 data-i18n="faqTitle">Before the first game</h2>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item reveal">
+            <summary data-i18n="faq2Q">Which devices are supported?</summary>
+            <p data-i18n="faq2A">Android 8.0 (API 26) or newer on an arm64-v8a device. There is no x86_64 emulator build and no iOS version.</p>
+          </details>
+          <details class="faq-item reveal">
+            <summary data-i18n="faq3Q">How does voice input work?</summary>
+            <p data-i18n="faq3A">Turn on voice mode and say only the opponent’s move in your own coordinates, for example “b two to b four” or “six one six two”. A headset play/pause button also toggles the microphone. After replying, the app speaks its move and turns the microphone back on.</p>
+          </details>
+          <details class="faq-item reveal">
+            <summary data-i18n="faqInvisibleQ">How does invisible input work?</summary>
+            <p data-i18n="faqInvisibleA">Turn it on and the screen splits into two halves: letters a–h on the left, ranks 1–8 on the right, bottom-up. Enter the “from” square with a letter and a digit, tap the left half to confirm, then enter “to” the same way. Choices are spoken, can be changed before confirmation, and the move applies right after the destination. A long press on the left cancels input; on the right it repeats the app’s last move.</p>
+          </details>
+          <details class="faq-item reveal">
+            <summary data-i18n="faq4Q">Will moves be spoken through the phone speaker?</summary>
+            <p data-i18n="faq4A">By default, sound goes to your headset. The phone speaker is used only if you enable that option in settings; a speaker button can mute speech for the current session.</p>
+          </details>
+          <details class="faq-item reveal">
+            <summary data-i18n="faq5Q">What happens if the real board and the app disagree?</summary>
+            <p data-i18n="faq5A">Use Undo to remove the last pair of moves, or start a new game. BoardHack cannot see the physical board, so the tracked position depends on moves entered into the app.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="licenses">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span><span data-i18n="licensesEyebrow">Licences and credits</span></p>
+          <h2 data-i18n="licensesTitle">Open engines, clear credits</h2>
+          <p data-i18n="licensesLead">BoardHack is distributed under GPL-3.0. Third-party engines and assets keep their own licences; the full list is kept with the site and the Android source.</p>
+        </div>
+        <article class="card license-card license-wide reveal">
+          <h3 data-i18n="licenseAppTitle">BoardHack — GPL-3.0</h3>
+          <p data-i18n="licenseAppText">The Android source is released under GPL-3.0 so the distributed APK can be rebuilt and audited.</p>
+          <div class="license-columns">
+            <div>
+              <h4 data-i18n="licenseThirdTitle">Engines and libraries</h4>
+              <ul class="license-list">
+                <li><a href="https://github.com/official-stockfish/Stockfish" target="_blank" rel="noopener noreferrer">Stockfish</a> <span data-i18n="licenseStockfish">— GPL-3.0 chess engine</span></li>
+                <li><strong>py-draughts</strong> <span data-i18n="licenseDraughts">— GPL-3.0 draughts engine</span></li>
+                <li><a href="https://github.com/bhlangonijr/chesslib" target="_blank" rel="noopener noreferrer">chesslib</a> <span data-i18n="licenseChesslib">— Apache-2.0 rules, FEN and PGN</span></li>
+              </ul>
+            </div>
+            <div>
+              <h4 data-i18n="licenseAssetsTitle">Pieces and fonts</h4>
+              <p data-i18n="licensePieces">Chess pieces: JohnPablok’s improved Cburnett set (CC BY-SA 3.0), changes listed in the notices. Unicode symbols: DejaVu Sans.</p>
+              <p data-i18n="licenseFont">Website fonts: Inter and Manrope (SIL OFL 1.1).</p>
+            </div>
+            <div>
+              <h4 data-i18n="licenseSourceTitle">Source code</h4>
+              <p data-i18n="licenseSourceText">Android app and this site are public. Releases are published from the site repository.</p>
+              <a class="text-link js-source-link" href="https://github.com/ForlTC/boardhack" target="_blank" rel="noopener noreferrer" data-i18n="licenseSourceLink">Android source</a>
+            </div>
+          </div>
+          <a class="text-link" href="../THIRD_PARTY_NOTICES.md" data-i18n="licenseNoticesLink">Full third-party notices</a>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand brand-footer" href="#top">
+        <img src="../assets/img/icon-192.png" alt="" width="34" height="34">
+        <span>BoardHack</span>
+      </a>
+      <p class="footer-tag" data-i18n="footerTag">Made for games played on a real board.</p>
+      <nav class="footer-nav" data-i18n-aria="footerNav" aria-label="Footer">
+        <a href="#games" data-i18n="navGames">Games</a>
+        <a href="#download" data-i18n="downloadShort">Download</a>
+        <a class="js-releases-link" href="https://github.com/ForlTC/boardhack-site/releases" target="_blank" rel="noopener noreferrer" data-i18n="footerReleases">Releases</a>
+        <a class="js-source-link" href="https://github.com/ForlTC/boardhack" target="_blank" rel="noopener noreferrer" data-i18n="footerSource">Source code</a>
+        <a href="#licenses" data-i18n="navLicenses">Licences</a>
+      </nav>
+      <p class="footer-note" data-i18n="footerNote">Android app · internet only for optional update checks · Android 8.0+</p>
+      <p class="footer-rights">© 2026 BoardHack contributors. <span data-i18n="footerRights">Site code is MIT; app and third-party licences are listed above.</span></p>
+    </div>
+  </footer>
+
+  <dialog class="lightbox qr-dialog" id="qrDialog" aria-labelledby="qrTitle">
+    <form method="dialog" class="lightbox-close-form">
+      <button type="submit" data-i18n-aria="lightboxClose" aria-label="Close">×</button>
+    </form>
+    <h2 id="qrTitle" data-i18n="qrTitle">Open on your phone</h2>
+    <div class="qr-box" id="qrCode" aria-hidden="true"></div>
+    <p class="qr-url" id="qrUrl"></p>
+    <p class="qr-instruction" data-i18n="qrInstruction">Point your phone camera at the code and tap the link that appears — the site will open on your phone.</p>
+    <button class="btn btn-ghost" type="button" id="qrCopyBtn" data-i18n="qrCopy">Copy link</button>
+  </dialog>
+
+  <dialog class="lightbox" id="lightbox" aria-label="Preview">
+    <form method="dialog" class="lightbox-close-form">
+      <button type="submit" data-i18n-aria="lightboxClose" aria-label="Close preview">×</button>
+    </form>
+    <img id="lightboxImage" alt="">
+    <p id="lightboxCaption"></p>
+  </dialog>
+
+  <script src="../assets/js/vendor/qrcode.min.js?v=1" defer></script>
+  <script src="../assets/js/i18n.js?v=7" defer></script>
+  <script src="../assets/js/release.js?v=7" defer></script>
+  <script src="../assets/js/analytics.js?v=1" defer></script>
+  <script src="../assets/js/main.js?v=7" defer></script>
+</body>
+</html>

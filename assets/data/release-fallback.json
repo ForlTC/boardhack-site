@@ -1,0 +1,13 @@
+{
+  "tag_name": "v1.0",
+  "name": "BoardHack 1.0",
+  "published_at": "2026-12-09T12:54:00Z",
+  "html_url": "https://github.com/ForlTC/boardhack-site/releases/tag/v1.0",
+  "assets": [
+    {
+      "name": "app.apk",
+      "size": 70048038,
+      "digest": "sha256:1fa7a82172eb02c482b3aa841d5991e4d54c2997e2ce65ece7ef7a988ffa9285"
+    }
+  ]
+}
