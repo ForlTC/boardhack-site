@@ -146,6 +146,20 @@ def main() -> None:
     (ROOT / "robots.txt").write_text(robots, encoding="utf-8")
     print("built robots.txt")
 
+    # 404.html is served at arbitrary unknown URLs, so its links must be
+    # absolute. Normalize them to the current BASE on every generation.
+    not_found_path = ROOT / "404.html"
+    if not_found_path.exists():
+        not_found = not_found_path.read_text(encoding="utf-8")
+        updated = re.sub(
+            r'href="https://[^"]*?(/assets/[^"]*|/#download|/)"',
+            lambda match: f'href="{BASE}{match.group(1)}"',
+            not_found,
+        )
+        if updated != not_found:
+            not_found_path.write_text(updated, encoding="utf-8")
+        print("built 404.html")
+
 
 if __name__ == "__main__":
     main()

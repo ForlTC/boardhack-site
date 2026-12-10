@@ -2,9 +2,8 @@
   'use strict';
 
   // GoatCounter (privacy-friendly, cookieless unique-visit counting).
-  // After registering at goatcounter.com, set SUBDOMAIN to your account name,
-  // e.g. 'boardhack'. Empty = analytics disabled. Never put a password here:
-  // this value is public in the page source and only identifies the site.
+  // SUBDOMAIN is public in the page source and only identifies the site;
+  // empty means analytics disabled. Never put a password here.
   var SUBDOMAIN = 'boardhack';
 
   if (!SUBDOMAIN) return;
