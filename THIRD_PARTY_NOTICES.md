@@ -1,8 +1,8 @@
 # Third-party notices
 
-BoardHack itself is distributed under GPL-3.0; see the Android application
-repository for its full licence text. The components below keep their own
-licences.
+BoardHack itself is distributed under GPL-3.0; see the
+[Android application repository](https://github.com/ForlTC/boardhack) for its
+full licence text. The components below keep their own licences.
 
 ## Engines and libraries used by the Android app
 

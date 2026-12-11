@@ -5,7 +5,9 @@
   // site repository; the APK asset is always named app.apk.
   var GITHUB_OWNER = 'ForlTC';
   var SITE_REPO = 'boardhack-site';
+  var APP_REPO = 'boardhack';
   var REPO = GITHUB_OWNER + '/' + SITE_REPO;
+  var APP_REPO_FULL = GITHUB_OWNER + '/' + APP_REPO;
   var LATEST_APK_URL = 'https://github.com/' + REPO + '/releases/latest/download/app.apk';
   var API_URL = 'https://api.github.com/repos/' + REPO + '/releases/latest';
   var FALLBACK_URL = (/(^|\/)(en|ru)(\/|$)/.test(window.location.pathname) ? '../' : '') + 'assets/data/release-fallback.json';
@@ -29,6 +31,9 @@
     });
     document.querySelectorAll('.js-source-link').forEach(function (el) {
       el.setAttribute('href', 'https://github.com/' + REPO);
+    });
+    document.querySelectorAll('.js-app-source-link').forEach(function (el) {
+      el.setAttribute('href', 'https://github.com/' + APP_REPO_FULL);
     });
   }
 
