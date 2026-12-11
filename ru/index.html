@@ -89,7 +89,7 @@
             <span data-i18n="heroTitle1">Play on a real board.</span><br>
             <span class="accent" data-i18n="heroTitle2">BoardHack plays your side.</span>
           </h1>
-          <p class="lede" data-i18n="heroText">BoardHack follows your game on a real board and plays your side. Just give it the opponent’s move — by voice or with invisible input, phone in hand — and keep your eyes on the board.</p>
+          <p class="lede" data-i18n="heroText">BoardHack keeps your game on a real board and plays for you. Just give it the opponent’s move — by voice, or with invisible input while holding the phone in your hand — and make the move you hear in your headset without taking your eyes off the board.</p>
           <div class="hero-actions">
             <a class="btn btn-amber btn-large js-download-apk" href="https://github.com/ForlTC/boardhack-site/releases/latest/download/app.apk" download>
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v11m0 0 4.5-4.5M12 14 7.5 9.5M4.5 17.5v2A1.5 1.5 0 0 0 6 21h12a1.5 1.5 0 0 0 1.5-1.5v-2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -109,6 +109,9 @@
             <span aria-hidden="true">·</span> <span data-release-size>66.8 MiB</span>
             <span aria-hidden="true">·</span> Android 8.0+ <span aria-hidden="true">·</span> arm64-v8a
           </p>
+          <p class="hero-feedback">
+            <a class="js-feedback-link" href="https://docs.google.com/forms/d/e/1FAIpQLScgweD31nzXHTrC3SJ9sS9Q09AHWr2ZNZyrc7E-96FQqP8NMA/viewform" target="_blank" rel="noopener noreferrer" data-i18n="feedbackLink">Feedback / Report a bug</a>
+          </p>
           <p class="hero-privacy" data-i18n="heroPrivacy">No account, ads or analytics; internet is only used for optional update checks.</p>
         </div>
 
@@ -117,7 +120,7 @@
             <img src="../assets/img/hero-art.webp" data-i18n-alt="heroArtAlt" alt="BoardHack artwork: a chess king wearing a gaming headset" width="1000" height="1000">
             <div class="hero-chip chip-voice">
               <span class="chip-icon" aria-hidden="true">🎙</span>
-              <span><strong data-i18n="heroChipVoiceTitle">Pass a move</strong><small data-i18n="heroChipVoiceText">b2 — b4</small></span>
+              <span><strong data-i18n="heroChipVoiceTitle">Pass a move</strong><small data-i18n="heroChipVoiceText">b2 - b4</small></span>
             </div>
             <div class="hero-chip chip-engine">
               <span class="chip-icon" aria-hidden="true">♞</span>
@@ -186,12 +189,12 @@
           <article class="card feature-card reveal">
             <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 14a3 3 0 0 0 3-3V6a3 3 0 1 0-6 0v5a3 3 0 0 0 3 3Zm7-3a7 7 0 0 1-14 0M12 18v3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div>
             <h3 data-i18n="featureVoiceTitle">Pass a move by voice</h3>
-            <p data-i18n="featureVoiceText">Tap the microphone or a headset button and say the opponent’s move in your own coordinates: “b two to b four.” After replying, BoardHack turns the microphone back on.</p>
+            <p data-i18n="featureVoiceText">Tap the microphone or a headset button and say the opponent’s move in your own coordinates: “b2 - b4”. After replying, BoardHack turns the microphone back on.</p>
           </article>
           <article class="card feature-card reveal">
             <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 9.5v5h3.2L12 18.8V5.2L7.2 9.5H4Z" fill="currentColor"/><path d="M15.5 9.2a4 4 0 0 1 0 5.6M17.8 6.8a7.4 7.4 0 0 1 0 10.4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div>
             <h3 data-i18n="featureSpeechTitle">Moves spoken aloud</h3>
-            <p data-i18n="featureSpeechText">The engine’s reply is spoken as coordinates, such as “b2 — d4”. Phrases, speed and volume are adjustable; sound goes to your headset by default.</p>
+            <p data-i18n="featureSpeechText">The engine’s reply is spoken as coordinates, such as “b2 - d4”. Phrases, speed and volume are adjustable; sound goes to your headset by default.</p>
           </article>
           <article class="card feature-card reveal">
             <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12Zm9.5 3a3 3 0 1 0 0-6 3 3 0 0 0 0 6ZM4 4l16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
@@ -232,7 +235,7 @@
           <li class="card step-card reveal">
             <span class="step-number">2</span>
             <h3 data-i18n="step2Title">Give it the opponent’s move</h3>
-            <p data-i18n="step2Text">Say it by voice — “b two to b four” in your own coordinates — or use invisible input, holding the phone without looking at the screen. The move is checked against the position.</p>
+            <p data-i18n="step2Text">Say it by voice — “b2 - b4” in your own coordinates — or use invisible input, holding the phone without looking at the screen. The move is checked against the position.</p>
           </li>
           <li class="card step-card reveal">
             <span class="step-number">3</span>
@@ -284,7 +287,7 @@
           </details>
           <details class="faq-item reveal">
             <summary data-i18n="faq3Q">How does voice input work?</summary>
-            <p data-i18n="faq3A">Turn on voice mode and say only the opponent’s move in your own coordinates, for example “b two to b four” or “six one six two”. A headset play/pause button also toggles the microphone. After replying, the app speaks its move and turns the microphone back on.</p>
+            <p data-i18n="faq3A">Turn on voice mode and say only the opponent’s move in your own coordinates, for example “b2 - b4” or “61 62”. A headset play/pause button also toggles the microphone. After replying, the app speaks its move and turns the microphone back on.</p>
           </details>
           <details class="faq-item reveal">
             <summary data-i18n="faqInvisibleQ">How does invisible input work?</summary>

@@ -296,6 +296,16 @@ h1 .accent {
   font-size: 0.98rem;
 }
 .hero-meta strong { color: var(--text-2); }
+.hero-feedback {
+  margin: 10px 0 0;
+  font-size: 0.95rem;
+}
+.hero-feedback a {
+  color: var(--text-3);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.hero-feedback a:hover { color: var(--text-2); }
 .hero-privacy {
   margin: 14px 0 0;
   color: var(--text-2);

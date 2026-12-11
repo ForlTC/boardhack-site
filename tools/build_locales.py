@@ -20,6 +20,13 @@ BASE = os.environ.get(
     "https://ForlTC.github.io/boardhack-site",
 ).rstrip("/")
 
+# Public Google Forms feedback link. Change this one value (and re-run the
+# generator) to replace the form later.
+FEEDBACK_URL = (
+    "https://docs.google.com/forms/d/e/"
+    "1FAIpQLScgweD31nzXHTrC3SJ9sS9Q09AHWr2ZNZyrc7E-96FQqP8NMA/viewform"
+)
+
 LOCALES = {
     "en": {
         "title": "BoardHack — Chess, Checkers & Board Game Assistant",
@@ -61,6 +68,7 @@ def build_locale(template: str, lang: str, meta: dict) -> str:
         "__OG_LOCALE__": meta["og_locale"],
         "__OG_ALT_LOCALE__": meta["alt_locale"],
         "__OG_IMAGE__": f"{BASE}/assets/img/og-image.jpg",
+        "__FEEDBACK_URL__": esc(FEEDBACK_URL),
     }
     page = template
     for key, value in replacements.items():
